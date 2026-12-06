@@ -52,7 +52,7 @@
         "commitlint": "^21.2.3",
         "lefthook": "^2.2.1",
         "oxlint": "^1.87.0",
-        "oxlint-plugin-eslint": "^1.87.0",
+        "oxlint-plugin-eslint": "^1.96.0",
         "oxlint-tsgolint": "^7.0.2004",
         "prettier": "^3.10.1",
         "tailwindcss": "^4.3.3",
